@@ -7,13 +7,27 @@ I am an undergraduate student at the University of Illinois Urbana-Champaign pur
 
 I am passionate about applying machine learning, data analytics, and statistical techniques to solve real-world problems. My experience includes healthcare data analysis, SQL query optimization, predictive modeling, interactive dashboard development, and data visualization.
 
-## Education
+## Featured Projects
 
-- University of Illinois Urbana-Champaign
-- B.S. in Information Science
-- Minor in Business
-- Expected Graduation: May 2027
-- GPA: 3.64/4.00 | Dean's List
+### Social Media Engagement Prediction
+
+**Python | Scikit-learn | Pandas | NumPy | Matplotlib**
+
+- Analyzed 7,050 Facebook posts and engineered 47 features to predict audience engagement.
+- Developed and evaluated four regression models.
+- Achieved a 6.28% reduction in RMSE compared with the baseline using Ridge Regression.
+
+[View GitHub Repository](https://github.com/richardlinnnn/social-media-engagement-prediction)
+
+### Beyond the Heroes: Marvel Interactive Analytics Dashboard
+
+**Python | Pandas | Altair | Streamlit**
+
+- Analyzed 16,376 Marvel character records across 13 original dataset features.
+- Developed four interactive visualizations with dynamic filters and customizable controls.
+- Deployed an interactive web application using Streamlit Community Cloud.
+
+[View GitHub Repository](https://github.com/richardlinnnn/marvel-final-project) | [Live Dashboard](https://marvel-final-project-richard.streamlit.app/)
 
 ## Technical Skills
 
@@ -37,27 +51,13 @@ May 2026 – July 2026
 - Optimized SQL queries, reducing execution time by approximately 67%, from 15 minutes to 5 minutes.
 - Developed three interactive Power BI dashboards and prepared weekly analytical reports.
 
-## Featured Projects
+## Education
 
-### Social Media Engagement Prediction
-
-**Python | Scikit-learn | Pandas | NumPy | Matplotlib**
-
-- Analyzed 7,050 Facebook posts and engineered 47 features to predict audience engagement.
-- Developed and evaluated four regression models.
-- Achieved a 6.28% reduction in RMSE compared with the baseline using Ridge Regression.
-
-[View GitHub Repository](https://github.com/richardlinnnn/social-media-engagement-prediction)
-
-### Beyond the Heroes: Marvel Interactive Analytics Dashboard
-
-**Python | Pandas | Altair | Streamlit**
-
-- Analyzed 16,376 Marvel character records across 13 original dataset features.
-- Developed four interactive visualizations with dynamic filters and customizable controls.
-- Deployed an interactive web application using Streamlit Community Cloud.
-
-[View GitHub Repository](https://github.com/richardlinnnn/marvel-final-project) | [Live Dashboard](https://marvel-final-project-richard.streamlit.app/)
+- University of Illinois Urbana-Champaign
+- B.S. in Information Science
+- Minor in Business
+- Expected Graduation: May 2027
+- GPA: 3.64/4.00 | Dean's List
 
 ## Currently Learning
 
